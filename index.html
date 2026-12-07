@@ -63,3 +63,11 @@ document.getElementById('rsvpForm').addEventListener('submit',e=>{e.preventDefau
 <audio id="bgMusic" loop>
   <source src="music.mp3" type="audio/mpeg">
 </audio>
+<script>
+document.addEventListener("click", function() {
+  const music = document.getElementById("bgMusic");
+  if (music) {
+    music.play();
+  }
+}, { once: true });
+</script>
